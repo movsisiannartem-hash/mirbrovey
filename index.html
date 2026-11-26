@@ -7,8 +7,9 @@
   <meta name="description" content="Мир бровей — студия перманентного макияжа в Краснодаре. Брови, губы и межресничка. Онлайн-запись и связь в Telegram.">
   <title>Мир бровей — студия перманентного макияжа в Краснодаре</title>
   <link rel="preload" href="./assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./site.js" defer></script>
+  <link rel="preload" href="./assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=2">
+  <script src="./site.js?v=2" defer></script>
 </head>
 <body>
   <main class="hero">
@@ -36,7 +37,6 @@
     <div class="hero__content">
       <p class="hero__eyebrow reveal">Студия перманентного макияжа<span class="hero__dot" aria-hidden="true"> · </span><span class="hero__city">Краснодар</span></p>
       <h1 class="hero__title reveal">Искусство<br>формы</h1>
-      <p class="hero__services reveal">Брови, губы и межресничка</p>
       <div class="hero__actions reveal">
         <button type="button" class="primary" data-booking aria-haspopup="dialog" aria-controls="booking">Записаться</button>
         <button type="button" class="text-link" data-pending>Смотреть работы</button>
@@ -64,18 +64,23 @@
   </dialog>
 
   <dialog class="panel panel--menu" id="menu" aria-labelledby="menu-title">
-    <div class="panel__heading">
-      <h2 id="menu-title" tabindex="-1" autofocus>Меню</h2>
-      <button type="button" class="icon-button panel__close" data-close aria-label="Закрыть меню">
-        <img class="icon" src="./assets/x-mark.svg" alt="" width="24" height="24">
-      </button>
+    <div class="menu__layout">
+      <div class="panel__heading">
+        <h2 id="menu-title" tabindex="-1" autofocus>Меню</h2>
+        <button type="button" class="icon-button panel__close" data-close aria-label="Закрыть меню">
+          <img class="icon" src="./assets/x-mark.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+      <nav class="menu__links" aria-label="Разделы сайта">
+        <button type="button" data-pending>Услуги</button>
+        <button type="button" data-pending>Работы</button>
+        <button type="button" data-pending>О студии</button>
+        <button type="button" data-pending>Контакты</button>
+      </nav>
+      <div class="menu__footer">
+        <button type="button" class="primary" data-booking aria-haspopup="dialog" aria-controls="booking">Записаться</button>
+      </div>
     </div>
-    <nav class="menu__links" aria-label="Разделы сайта">
-      <button type="button" data-pending>Услуги</button>
-      <button type="button" data-pending>Работы</button>
-      <button type="button" data-pending>О студии</button>
-      <button type="button" data-pending>Контакты</button>
-    </nav>
   </dialog>
 
   <div class="visually-hidden" id="notice-status" role="status"></div>

@@ -37,15 +37,20 @@ noticeClose.addEventListener('click', () => {
 for (const trigger of document.querySelectorAll('[data-booking]')) {
   trigger.addEventListener('click', () => {
     bookingTrigger = notice.contains(trigger) ? noticeTrigger : trigger;
+    if (menu.open) {
+      bookingTrigger = menuTrigger;
+      menu.close();
+    }
     hideNotice();
     booking.showModal();
   });
 }
 
 booking.addEventListener('close', () => {
+  if (booking.open) return;
   const fallback = document.querySelector('.hero__actions [data-booking]');
   const target = bookingTrigger?.getClientRects().length ? bookingTrigger : fallback;
-  target.focus();
+  target.focus({ preventScroll: true });
 });
 
 menuTrigger.addEventListener('click', () => {
