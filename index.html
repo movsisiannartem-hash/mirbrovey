@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2b2317">
+  <meta name="description" content="Мир бровей — студия перманентного макияжа в Краснодаре. Брови, губы и межресничка. Онлайн-запись и связь в Telegram.">
+  <title>Мир бровей — студия перманентного макияжа в Краснодаре</title>
+  <link rel="preload" href="./assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <main class="hero">
+    <div class="hero__photo" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 767px)" srcset="./assets/portrait-mobile.webp">
+        <img src="./assets/portrait-desktop.webp" width="1672" height="941" alt="" fetchpriority="high">
+      </picture>
+    </div>
+
+    <header class="header">
+      <span class="wordmark">Мир бровей</span>
+      <nav class="header__nav" aria-label="Разделы сайта">
+        <button type="button" data-pending>Услуги</button>
+        <button type="button" data-pending>Работы</button>
+        <button type="button" data-pending>О студии</button>
+        <button type="button" data-pending>Контакты</button>
+      </nav>
+      <button type="button" class="header__booking text-link" data-booking aria-haspopup="dialog" aria-controls="booking">Записаться</button>
+      <button type="button" class="header__menu icon-button" data-open-menu aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="menu">
+        <img class="icon" src="./assets/bars-3.svg" alt="" width="30" height="30">
+      </button>
+    </header>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Студия перманентного макияжа<span class="hero__dot" aria-hidden="true"> · </span><span class="hero__city">Краснодар</span></p>
+      <h1 class="hero__title reveal">Искусство<br>формы</h1>
+      <p class="hero__services reveal">Брови, губы и межресничка</p>
+      <div class="hero__actions reveal">
+        <button type="button" class="primary" data-booking aria-haspopup="dialog" aria-controls="booking">Записаться</button>
+        <button type="button" class="text-link" data-pending>Смотреть работы</button>
+      </div>
+    </div>
+  </main>
+
+  <dialog class="panel" id="booking" aria-labelledby="booking-title">
+    <div class="panel__heading">
+      <h2 id="booking-title" tabindex="-1" autofocus>Записаться</h2>
+      <button type="button" class="icon-button panel__close" data-close aria-label="Закрыть запись">
+        <img class="icon" src="./assets/x-mark.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+    <div class="panel__actions">
+      <a class="primary" href="https://n380511.yclients.com/?utm_source=taplink">
+        Записаться онлайн
+        <img class="icon" src="./assets/arrow-up-right.svg" alt="" width="20" height="20">
+      </a>
+      <a class="panel__secondary" href="https://t.me/mirbrovey_bot">
+        Написать <span class="panel__service">в Telegram</span>
+        <img class="icon" src="./assets/arrow-up-right.svg" alt="" width="20" height="20">
+      </a>
+    </div>
+  </dialog>
+
+  <dialog class="panel panel--menu" id="menu" aria-labelledby="menu-title">
+    <div class="panel__heading">
+      <h2 id="menu-title" tabindex="-1" autofocus>Меню</h2>
+      <button type="button" class="icon-button panel__close" data-close aria-label="Закрыть меню">
+        <img class="icon" src="./assets/x-mark.svg" alt="" width="24" height="24">
+      </button>
+    </div>
+    <nav class="menu__links" aria-label="Разделы сайта">
+      <button type="button" data-pending>Услуги</button>
+      <button type="button" data-pending>Работы</button>
+      <button type="button" data-pending>О студии</button>
+      <button type="button" data-pending>Контакты</button>
+    </nav>
+  </dialog>
+
+  <div class="visually-hidden" id="notice-status" role="status"></div>
+  <aside class="notice" id="notice" aria-label="Уведомление" inert>
+    <span>Блок в разработке</span>
+    <button type="button" class="primary notice__booking" data-booking aria-haspopup="dialog" aria-controls="booking">Записаться</button>
+    <button type="button" class="icon-button notice__close" id="dismiss-notice" aria-label="Закрыть уведомление">
+      <img class="icon" src="./assets/x-mark.svg" alt="" width="20" height="20">
+    </button>
+  </aside>
+</body>
+</html>
